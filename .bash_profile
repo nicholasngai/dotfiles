@@ -65,6 +65,7 @@ export NVM_DIR=~/.nvm
 export PATH=~/.local/bin${PATH:+:$PATH}
 export C_INCLUDE_PATH=~/.local/include${C_INCLUDE_PATH:+:$C_INCLUDE_PATH}
 export PKG_CONFIG_PATH=~/.local/lib/pkgconfig${PKG_CONFIG_PATH:+:$PKG_CONFIG_PATH}
+export EMAIL=nicholas@ngai.me
 export EDITOR=ex
 export VISUAL=vim
 export HISTSIZE=100000
