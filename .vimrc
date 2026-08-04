@@ -101,6 +101,8 @@ let g:prettier#config#prose_wrap = 'preserve'
 let g:prettier#config#html_whitespace_sensitivity = 'css'
 
 " YouCompleteMe config.
+let g:ycm_goto_buffer_command = 'new-tab'
+let g:jedi#use_tabs_not_buffers = 1
 let g:ycm_roslyn_binary_path = '/Users/nngai/.cache/omnisharp-vim/omnisharp-roslyn/OmniSharp'
 
 " Omnisharp config.
@@ -108,3 +110,11 @@ let g:OmniSharp_server_use_net6 = 1
 let g:OmniSharp_server_stdio = 0
 
 autocmd BufWritePre *.js,*.jsx,*.mjs,*.ts,*.tsx,*.css,*.less,*.scss,*.json,*.graphql,*.vue,*.yaml,*.html PrettierAsync
+
+" Shortcuts.
+map <leader>D :YcmDiags<CR>
+map <leader>h :YcmCompleter GetDoc<CR>
+map <leader>g :YcmCompleter GoToDefinitionElseDeclaration<CR>
+map <leader>G :YcmCompleter GoToReferences<CR>
+map <leader>f :YcmCompleter FixIt<CR>
+map <leader>r :YcmForceCompileAndDiagnostics<CR>
