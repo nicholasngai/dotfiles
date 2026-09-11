@@ -68,6 +68,7 @@ export PKG_CONFIG_PATH=~/.local/lib/pkgconfig${PKG_CONFIG_PATH:+:$PKG_CONFIG_PAT
 export EMAIL=nicholas@ngai.me
 export EDITOR=ex
 export VISUAL=vim
+export HISTCONTROL=ignoreboth
 export HISTSIZE=100000
 export HISTFILESIZE=100000
 export GPG_TTY=$(tty)
