@@ -104,6 +104,14 @@ let g:prettier#config#html_whitespace_sensitivity = 'css'
 let g:ycm_goto_buffer_command = 'new-tab'
 let g:jedi#use_tabs_not_buffers = 1
 let g:ycm_roslyn_binary_path = '/Users/nngai/.cache/omnisharp-vim/omnisharp-roslyn/OmniSharp'
+let g:ycm_language_server =
+  \ [
+  \   {
+  \     'name': 'terraform',
+  \     'cmdline': ['terraform-ls', 'serve'],
+  \     'filetypes': [ 'terraform' ]
+  \   }
+  \ ]
 
 " Omnisharp config.
 let g:OmniSharp_server_use_net6 = 1
